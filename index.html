@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>NEON SNAKE</h1>
+        <div class="score-board">
+            <div class="score-item">SCORE: <span id="currentScore">0</span></div>
+            <div class="score-item">HIGH SCORE: <span id="highScore">0</span></div>
+        </div>
+        <div class="canvas-wrapper">
+            <canvas id="snakeGame" width="400" height="400"></canvas>
+            <div id="startOverlay" class="overlay">
+                <button id="startButton">START GAME</button>
+            </div>
+            <div id="gameOverOverlay" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <button id="restartButton">RESTART</button>
+            </div>
+        </div>
+        <div class="controls-hint">
+            Use ARROW KEYS to move
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
